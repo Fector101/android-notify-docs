@@ -95,6 +95,9 @@ TRACK = "/storage/emulated/0/Ringtones/my_ringtone.ogg"
 
 class MyMediaController:
     def __init__(self, path):
+        self._used_paused = False
+        self._playing = False
+        self._pos = 0.0
         self._sound = KivySoundLoader.load(path, audio_output_provider="android")
 
 # --- MediaController contract -----------------------------------------
