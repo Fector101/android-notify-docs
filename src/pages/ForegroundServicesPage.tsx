@@ -25,6 +25,7 @@ package = get_package_name()
 
 
 def on_broadcast(context, intent):
+    notification.updateMessage(intent.getAction())
     print(f"Button action: {intent.getAction()}")
 
 
